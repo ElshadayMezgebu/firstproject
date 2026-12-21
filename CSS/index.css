@@ -83,3 +83,48 @@
   border-radius: 10px;
   text-align: center;
 }
+.Department {
+  display: flex;
+  box-shadow: 2px 2px 4px rgba(165, 42, 42, 0.7);
+}
+.Department .Box-1 {
+  box-shadow: 2px 2px 4px rgba(165, 42, 42, 0.7);
+}
+.Department .Box-2 {
+  box-shadow: 2px 2px 4px rgba(165, 42, 42, 0.7);
+}
+.Department .Box-3 {
+  box-shadow: 2px 2px 4px rgba(165, 42, 42, 0.7);
+}
+.Department .Box-4 {
+  box-shadow: 2px 2px 4px rgba(165, 42, 42, 0.7);
+}
+footer {
+  display: flex;
+}
+.finote-hiwot {
+  background-image: url("../images/children.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+.finote-hiwot h1 {
+  color: rgb(227, 242, 231);
+  font-size: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.finote-hiwot p {
+  color: black;
+  font-size: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+html {
+  scroll-behavior: smooth;
+}
