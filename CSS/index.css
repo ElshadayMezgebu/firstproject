@@ -128,3 +128,77 @@ footer {
 html {
   scroll-behavior: smooth;
 }
+.service {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+}
+.service-box p {
+  background-color: rgb(86, 27, 43);
+  color: white;
+}
+.service-box-1 p {
+  background-color: rgb(86, 27, 43);
+  color: white;
+}
+.service-box-2 p {
+  background-color: rgb(86, 27, 43);
+  color: white;
+}
+.service-box-3 p {
+  background-color: rgb(86, 27, 43);
+  color: white;
+}
+.gebril {
+  background-image: url("../images/gebrilchurch.png");
+
+    
+    width: 100%;
+    min-height: 600px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.gebril h1 {
+    color: white;
+    font-size: 40px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+
+
+.services {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+.scholars {
+  background-image: url("../images/kolo.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 400px;    
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  justify-content: center;
+
+}
