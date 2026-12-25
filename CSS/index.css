@@ -1417,6 +1417,11 @@ a {
         padding: 50px 5%;
     }
 }
+
 .navigation a.lastchild {
     color: white;
+}
+
+.navigation a.lastchild:hover {
+    color: #882D2E;
 }
