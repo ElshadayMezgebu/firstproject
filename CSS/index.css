@@ -333,28 +333,23 @@ footer::after {
 
     z-index: -1;
 }
-/* Footer text */
 
 
-/* Footer headings */
 footer h2,
 footer h3 {
     color: #FFFFFF;
 }
 
-/* Footer links */
 footer a {
     color: #FFFFFF;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
-/* Hover effect */
 footer a:hover {
     color: #D6B77A;
 }
 
-/* Footer icons */
 footer i {
     color: #FFFFFF;
     transition: color 0.3s ease;
@@ -711,7 +706,7 @@ border-radius: 5px;
 .register-submit:hover {
     background-color: #5F1E20;
 }
-/* Educations Section */
+
 .educations {
     padding: 30px 4%;
     background-color: #f5f4f1;
@@ -727,7 +722,6 @@ border-radius: 5px;
 
 }
 
-/* Cards Container */
 .educations-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -749,7 +743,6 @@ border-radius: 5px;
   transform: translateY(-6px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
-/* Equal Image Sizes */
 .education-box img {
     width: 100%;
     height: 300px;
@@ -758,19 +751,16 @@ border-radius: 5px;
     border-radius: 5px;
 }
 
-/* Card Titles */
 .education-box h2 {
     font-size: 24px;
     margin: 20px 0 10px;
 }
 
-/* Card Description */
 .education-box p {
     font-size: 17px;
     margin-bottom: 10px;
 }
 
-/* Responsive Design */
 @media (max-width: 1000px) {
     .educations-container {
         grid-template-columns: repeat(2, 1fr);
@@ -783,13 +773,7 @@ border-radius: 5px;
     }
 }
 
-/* ==========================================
-   COMMUNITY PORTAL - INDEX 5
-   Kichene Debre Selam Medhanealem Church
-========================================== */
 
-
-/* GENERAL SETTINGS */
 
 body {
     background-color: #f5f2f0;
@@ -806,9 +790,7 @@ a {
 }
 
 
-/* ==========================================
-   HERO SECTION
-========================================== */
+
 
 .community-hero {
     position: relative;
@@ -895,14 +877,7 @@ a {
 }
 
 
-/* ==========================================
-   INTRODUCTION SECTION
-========================================== */
 
-
-/* ==========================================
-   COMMUNITY INTRODUCTION
-========================================== */
 
 .community-intro {
     background-color: #f5f3f1;
@@ -927,9 +902,7 @@ a {
 }
 
 
-/* ==========================================
-   SECTION HEADINGS
-========================================== */
+
 
 .community-services h1,
 .announcements h1,
@@ -957,9 +930,7 @@ a {
 }
 
 
-/* ==========================================
-   COMMUNITY SERVICES
-========================================== */
+
 
 .community-services {
     padding: 70px 5%;
@@ -1041,9 +1012,6 @@ a {
 }
 
 
-/* ==========================================
-   ANNOUNCEMENTS
-========================================== */
 
 .announcements {
     background-color: white;
@@ -1095,9 +1063,7 @@ a {
 }
 
 
-/* ==========================================
-   UPCOMING EVENTS
-========================================== */
+
 
 .upcoming-events {
     padding: 75px 6%;
