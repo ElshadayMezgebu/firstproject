@@ -899,14 +899,17 @@ a {
    INTRODUCTION SECTION
 ========================================== */
 
+
+/* ==========================================
+   COMMUNITY INTRODUCTION
+========================================== */
+
 .community-intro {
     background-color: #f5f3f1;
     margin: 40px 100px;
     padding: 45px;
-
     border-radius: 10px;
     text-align: center;
-
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
 }
 
@@ -967,7 +970,6 @@ a {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
-
     max-width: 1400px;
     margin: 40px auto;
 }
@@ -985,7 +987,6 @@ a {
     border-top: 4px solid #882D2E;
 
     box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.08);
-
     transition: 0.3s ease;
 }
 
@@ -998,7 +999,6 @@ a {
 .service-icon {
     width: 75px;
     height: 75px;
-
     background-color: #f5f2f0;
     border-radius: 50%;
 
@@ -1026,12 +1026,12 @@ a {
 .service-card a {
     background-color: #211F1D;
     color: white;
-
     padding: 11px 18px;
     border-radius: 7px;
 
     font-size: 13px;
     font-weight: bold;
+    text-decoration: none;
 
     transition: 0.3s ease;
 }
@@ -1054,21 +1054,17 @@ a {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-
     max-width: 1300px;
     margin: 40px auto;
 }
 
 .announcement-card {
     background-color: #f5f3f1;
-
     padding: 30px;
     border-radius: 8px;
-
     border-left: 5px solid #882D2E;
 
     box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
-
     transition: 0.3s ease;
 }
 
@@ -1079,13 +1075,10 @@ a {
 
 .announcement-label {
     display: inline-block;
-
     background-color: #1E3B2F;
     color: white;
-
     padding: 6px 12px;
     border-radius: 5px;
-
     font-size: 12px;
     margin-bottom: 18px;
 }
@@ -1115,19 +1108,16 @@ a {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
-
     max-width: 1200px;
     margin: 40px auto;
 }
 
 .event-card {
     background-color: white;
-
     border-radius: 10px;
     overflow: hidden;
 
     box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.1);
-
     transition: 0.3s ease;
 }
 
@@ -1140,7 +1130,6 @@ a {
     width: 100%;
     height: 300px;
     object-fit: cover;
-
     transition: 0.4s ease;
 }
 
@@ -1183,10 +1172,8 @@ a {
 .registration form,
 .prayer-request form {
     background-color: #f5f3f1;
-
     max-width: 700px;
     margin: 40px auto;
-
     padding: 40px;
 
     border-radius: 10px;
@@ -1212,6 +1199,7 @@ a {
 .form-group select,
 .form-group textarea {
     width: 100%;
+    box-sizing: border-box;
 
     padding: 13px;
     border: 1px solid #ccc;
@@ -1235,28 +1223,42 @@ a {
     resize: vertical;
 }
 
+
+/* ==========================================
+   FORM BUTTONS
+========================================== */
+
 .registration form button,
 .prayer-request form button {
     background-color: #882D2E;
     color: white;
 
+    width: 100%;
+    min-height: 48px;
+
+    padding: 12px 20px;
+
     border: none;
     border-radius: 8px;
 
-    padding: 13px 25px;
-    width: 100%;
-
     font-family: "Noto Serif", serif;
-    font-weight: bold;
     font-size: 15px;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
     cursor: pointer;
-    transition: 0.3s ease;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
 }
 
 .registration form button:hover,
 .prayer-request form button:hover {
     background-color: #1E3B2F;
+    transform: translateY(-2px);
 }
 
 #registrationMessage,
@@ -1291,7 +1293,6 @@ a {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
-
     max-width: 1200px;
     margin: 40px auto;
 }
@@ -1312,7 +1313,6 @@ a {
 
     border-radius: 8px;
     border-bottom: 5px solid #882D2E;
-
     transition: 0.3s ease;
 }
 
@@ -1341,6 +1341,8 @@ a {
     border-radius: 7px;
 
     font-weight: bold;
+    text-decoration: none;
+
     transition: 0.3s ease;
 }
 
@@ -1350,3 +1352,71 @@ a {
 }
 
 
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .announcement-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .community-intro {
+        margin: 40px 40px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .community-intro {
+        margin: 25px 15px;
+        padding: 25px 20px;
+    }
+
+    .community-intro h1,
+    .community-services h1,
+    .announcements h1,
+    .upcoming-events h1,
+    .registration h1,
+    .prayer-request h1,
+    .church-media h1 {
+        font-size: 25px;
+    }
+
+    .service-container,
+    .announcement-container,
+    .event-container,
+    .media-container {
+        grid-template-columns: 1fr;
+    }
+
+    .registration form,
+    .prayer-request form {
+        padding: 25px 20px;
+    }
+
+    .event-card img {
+        height: 220px;
+    }
+
+    .media-card {
+        padding: 30px 20px;
+    }
+
+    .community-services,
+    .announcements,
+    .upcoming-events,
+    .registration,
+    .prayer-request,
+    .church-media {
+        padding: 50px 5%;
+    }
+}
+.navigation a.lastchild {
+    color: white;
+}
