@@ -53,8 +53,9 @@ font-family: "Noto Serif", serif;
 
   z-index: -1;
 }
-.navigation .lastchild{
-color: #FFFFFF;
+
+.navigation ul li:nth-child(5) a {
+    color: white;
 }
 .header img {
   border-radius: 50%;
@@ -230,30 +231,66 @@ body {
   margin: 10pxs;
    font-family: "Noto Serif", serif;
 }
-.Box{
+.Box {
   display: flex;
-  justify-content: space-between;
   flex-direction: column;
-  width: 23%;
-  border: 1px;
- justify-content: center;
-      align-items: center;
-      border-radius: 5px;
-      color: black;
-      padding: 10px;
-      gap: 1.1em;
+  justify-content: space-between;
+  align-items: center;
 
-  background-color: white;
+  width: 23%;
+  padding: 15px;
+  gap: 15px;
+
+  background-color: #F5F2F0;
+  color: #211F1D;
+
+  border: 1px solid #e5ded9;
+  border-radius: 12px;
+
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.Box img{
+
+.Box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.Box img {
   width: 90%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
 }
-.Box a{
+
+.Box h2 {
+  color: #1E3B2F;
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.Box p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.Box a {
   text-decoration: none;
   color: white;
-    background-color: #211F1D;
-    padding: 10px;
-    border-radius: 10px;
+  background-color: #882D2E;
+
+  padding: 11px 20px;
+  border-radius: 8px;
+
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.Box a:hover {
+  background-color: #1E3B2F;
 }
 
   footer {
@@ -708,7 +745,10 @@ border-radius: 5px;
     align-items: center;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
 }
-
+.education-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
 /* Equal Image Sizes */
 .education-box img {
     width: 100%;
@@ -742,3 +782,571 @@ border-radius: 5px;
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================
+   COMMUNITY PORTAL - INDEX 5
+   Kichene Debre Selam Medhanealem Church
+========================================== */
+
+
+/* GENERAL SETTINGS */
+
+body {
+    background-color: #f5f2f0;
+    font-family: "Noto Serif", serif;
+    color: #211F1D;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.community-hero {
+    position: relative;
+    background-image: url("../images/festival.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 750px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+
+    padding: 30px;
+    overflow: hidden;
+
+    animation: zoomBg 20s ease-in-out infinite alternate;
+}
+
+.community-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0.7)
+    );
+
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 950px;
+    animation: fadeInUp 1.2s ease-out;
+}
+
+.hero-content h1 {
+    color: white;
+    font-family: "Noto Serif", serif;
+    font-size: 45px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px black;
+}
+
+.hero-content p {
+    color: white;
+    font-family: "Sofia", cursive;
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #882D2E;
+    color: white;
+
+    padding: 14px 30px;
+    border-radius: 8px;
+
+    font-family: "Noto Serif", serif;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: #1E3B2F;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ==========================================
+   INTRODUCTION SECTION
+========================================== */
+
+.community-intro {
+    background-color: #f5f3f1;
+    margin: 40px 100px;
+    padding: 45px;
+
+    border-radius: 10px;
+    text-align: center;
+
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.community-intro h1 {
+    color: #882D2E;
+    font-family: "Noto Serif", serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.community-intro p {
+    color: #211F1D;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.community-services h1,
+.announcements h1,
+.upcoming-events h1,
+.registration h1,
+.prayer-request h1,
+.church-media h1 {
+    font-family: "Noto Serif", serif;
+    color: #882D2E;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.community-services > p,
+.announcements > p,
+.upcoming-events > p,
+.registration > p,
+.prayer-request > p,
+.church-media > p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* ==========================================
+   COMMUNITY SERVICES
+========================================== */
+
+.community-services {
+    padding: 70px 5%;
+    background-color: #f5f2f0;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 30px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    border-radius: 8px;
+    border-top: 4px solid #882D2E;
+
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 3px 8px 18px rgba(0, 0, 0, 0.15);
+    border-top-color: #1E3B2F;
+}
+
+.service-icon {
+    width: 75px;
+    height: 75px;
+
+    background-color: #f5f2f0;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.service-card h2 {
+    color: #882D2E;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+
+.service-card a {
+    background-color: #211F1D;
+    color: white;
+
+    padding: 11px 18px;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.service-card a:hover {
+    background-color: #882D2E;
+}
+
+
+/* ==========================================
+   ANNOUNCEMENTS
+========================================== */
+
+.announcements {
+    background-color: white;
+    padding: 75px 6%;
+}
+
+.announcement-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    max-width: 1300px;
+    margin: 40px auto;
+}
+
+.announcement-card {
+    background-color: #f5f3f1;
+
+    padding: 30px;
+    border-radius: 8px;
+
+    border-left: 5px solid #882D2E;
+
+    box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-7px);
+    border-left-color: #1E3B2F;
+}
+
+.announcement-label {
+    display: inline-block;
+
+    background-color: #1E3B2F;
+    color: white;
+
+    padding: 6px 12px;
+    border-radius: 5px;
+
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.announcement-card h2 {
+    color: #882D2E;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.announcement-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   UPCOMING EVENTS
+========================================== */
+
+.upcoming-events {
+    padding: 75px 6%;
+    background-color: #f5f2f0;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.event-card {
+    background-color: white;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.1);
+
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 3px 8px 18px rgba(0, 0, 0, 0.16);
+}
+
+.event-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    transition: 0.4s ease;
+}
+
+.event-card:hover img {
+    transform: scale(1.03);
+}
+
+.event-details {
+    padding: 25px;
+}
+
+.event-details h2 {
+    color: #882D2E;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.event-details p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.event-details span {
+    color: #1E3B2F;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   REGISTRATION
+========================================== */
+
+.registration {
+    background-color: white;
+    padding: 75px 5%;
+}
+
+.registration form,
+.prayer-request form {
+    background-color: #f5f3f1;
+
+    max-width: 700px;
+    margin: 40px auto;
+
+    padding: 40px;
+
+    border-radius: 10px;
+    border-top: 5px solid #882D2E;
+
+    box-shadow: 2px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: #882D2E;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+    background-color: white;
+    font-size: 14px;
+
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #882D2E;
+    box-shadow: 0 0 0 3px rgba(136, 45, 46, 0.13);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.registration form button,
+.prayer-request form button {
+    background-color: #882D2E;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 13px 25px;
+    width: 100%;
+
+    font-family: "Noto Serif", serif;
+    font-weight: bold;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.registration form button:hover,
+.prayer-request form button:hover {
+    background-color: #1E3B2F;
+}
+
+#registrationMessage,
+#prayerMessage {
+    text-align: center;
+    color: #1E3B2F;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ==========================================
+   PRAYER REQUEST
+========================================== */
+
+.prayer-request {
+    padding: 75px 5%;
+    background-color: #f5f2f0;
+}
+
+
+/* ==========================================
+   CHURCH MEDIA
+========================================== */
+
+.church-media {
+    background-color: white;
+    padding: 75px 6%;
+}
+
+.media-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.media-card {
+    background-color: #211F1D;
+    color: white;
+
+    min-height: 280px;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    border-radius: 8px;
+    border-bottom: 5px solid #882D2E;
+
+    transition: 0.3s ease;
+}
+
+.media-card:hover {
+    background-color: #1E3B2F;
+    transform: translateY(-7px);
+}
+
+.media-card h2 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.media-card p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.media-card a {
+    background-color: #882D2E;
+    color: white;
+
+    padding: 12px 22px;
+    border-radius: 7px;
+
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.media-card a:hover {
+    background-color: white;
+    color: #882D2E;
+}
+
+
